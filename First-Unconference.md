@@ -31,7 +31,7 @@ Session 2
 
 [[What will be the impact on trainees when traditional "low level" tasks are automated? Edward Hill]]
 
-[[What is the *present* of knowledge and professions?  What is knowledge? Carlos]]
+[[What is the present of knowledge and professions?  What is knowledge? Carlos]]
 
 [[Commercialized or Scientized Expertise - Steffan]]
 
