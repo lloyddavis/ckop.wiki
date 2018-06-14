@@ -1,6 +1,6 @@
-June 13th 2018
+London, June 13th 2018
 
-These are the sessions that were called
+These are the sessions that were called.  A red link means that no notes have been supplied for this session yet.  If you click on red link it will automatically create a new page for you to add your notes. If you called a session and it didn't happen or was merged, please amend this list.
 
 Session 1
 
