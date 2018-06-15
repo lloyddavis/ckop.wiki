@@ -14,7 +14,7 @@ This free [unconference](https://en.wikipedia.org/wiki/Unconference) organised b
 
 ## Agenda
 
-At an unconference the agenda is created collaboratively by the group.  The notes here are created in the same spirit, no single person has created this record.  If you attended, we warmly welcome your contributions, writing or editing the notes. If you're unfamiliar with using a wiki we've [[made a page to help you | Using This Wiki]]. You will need to sign up for a github.com account to be able to contribute.  
+At an unconference the agenda is created collaboratively by the group.  The notes here are created in the same spirit, no single person has created this record.  If you attended, we warmly welcome your contributions, writing or editing the notes. If you're unfamiliar with using a wiki we've [[made a page to help you | Using This Wiki]]. Anyone can read these pages, but you will need to sign up for a github.com account to be able to contribute or change anything.  
 
 The links below represent sessions that were called at the beginning of the day.  If the link is red that means that nobody has yet added any notes for that session.  If you click on a red link you will create a new page and you can add your notes.  Please say in your notes whether you're adding something as the person who called the session, someone who attended or someone who didn't attend but has something to say about the subject or further questions to ask.
 
