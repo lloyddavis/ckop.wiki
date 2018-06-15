@@ -26,32 +26,32 @@ In the fluid nature of the day, it's possible that the session didn't happen or 
 
 [[How to Asess Competencies coming from Self-Learning]] - Laura Degiovanni
 
-[[What does the concept of professional/professionalism mean today?]] - Hilary Somerlad
+[[What does the concept of professional/professionalism mean today?]] - Hilary Sommerlad
 
-[[The nature of learning in the 4th Age]] - Jacqueline
+[[The nature of learning in the 4th Age]] - Jacqueline Venencia
 
 [[Is there still value in the status of professions/professionals?]] - Cara Reed
 
-[[Who/What is a Profession(al)? Who Decides what constitutes knowledge?]] - Caroline
+[[Who/What is a Profession(al)? Who Decides what constitutes knowledge?]] - Caroline Clarke
 
-[[Working with uncertainty (uncertainty doesn't equal risk)]] - Mark
+[[Working with uncertainty (uncertainty doesn't equal risk)]] - Mark Fenton-O'Creevy
 
-[[How do we support learners and teachers? Humanistic Learning & Assessment ]] - Denise
+[[How do we support learners and teachers? Humanistic Learning & Assessment ]] - Denise Preece
 
 [[Training Design]] - Richard Gadd
 
 
 ### Session 2
 
-[[How might knowledge in the future differ from knowledge in the present?]] Ann C
+[[How might knowledge in the future differ from knowledge in the present?]] Ann Cuncliffe
 
-[[How will the way we learn be changed by new technologies?]] - Norman
+[[How will the way we learn be changed by new technologies?]] - Norman Edwards
 
-[[What will be the impact on trainees when traditional "low level" tasks are automated?]] -  Edward Hill
+[[What will be the impact on trainees when traditional "low level" tasks are automated?]] - Edward Hill
 
-[[What is the present of knowledge and professions?  What is knowledge?]] -  Carlos
+[[What is the present of knowledge and professions?  What is knowledge?]] - Carlos Azevedo
 
-[[Commercialized or Scientized Expertise]] - Steffan
+[[Commercialized or Scientized Expertise]] - Staffan Furusten
 
 [[Where/How do ethics fit into the future of porfessions?]] - Nik Winchester
 
@@ -66,15 +66,15 @@ In the fluid nature of the day, it's possible that the session didn't happen or 
 
 [[Company/Self Learning]]  - Vishal Patel
 
-[[How low level managers develop practices in orgs. Learning in changing context.]] - Olga
+[[How low level managers develop practices in orgs. Learning in changing context.]] - Olga Andrianova
 
-[[What is the future for manager education?]]  - Ali
+[[What is the future for manager education?]] - Ali Rostron
 
-[[How can we build on what we do today?]] - Emma
+[[How can we build on what we do today?]] - Emma Bell
 
-[[Non-professionals in the professions - generating trust]] - Edward
+[[Non-professionals in the professions - generating trust]] - Edward Hill
 
-[[Definitions of knowledge, professions and competencies - emotional labour, "innate" skills]] - Rachael
+[[Definitions of knowledge, professions and competencies - emotional labour, "innate" skills]] - Rachael McIlroy
 
 [[Training - what might a future training establishment look like?]] - Richard Gadd
 
