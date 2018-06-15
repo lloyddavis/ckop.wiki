@@ -2,7 +2,9 @@
 
 <a data-flickr-embed="true"  href="https://www.flickr.com/photos/lloyd-davis/42094643614/in/dateposted/" title="IMG_20180613_121703"><img src="https://farm2.staticflickr.com/1759/42094643614_39f725e3d7.jpg" width="500" height="424" alt="IMG_20180613_121703"></a>
 
-This free [unconference](https://en.wikipedia.org/wiki/Unconference) organised by [CKOP](http://business-school.open.ac.uk/research/activity/CKOP) took place on 13th June in London and was open to anyone interested in the future of professional work.  Our invitation asked:
+This free [unconference](https://en.wikipedia.org/wiki/Unconference) organised by [CKOP](http://business-school.open.ac.uk/research/activity/CKOP) took place on 13th June in London and was open to anyone interested in the future of professional work. The purpose of the unconference was to facilitate discussions that might lead to new working relationships and projects in this area.
+
+Our invitation asked:
 
 * How will we, as professionals, organise our work and learning in the future?
 
