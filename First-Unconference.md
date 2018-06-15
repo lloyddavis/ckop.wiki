@@ -1,64 +1,82 @@
-## London, June 13th 2018
+## ‘What is the Future of Professional Knowledge and Learning?’
 
-These are the sessions that were called.  A red link means that no notes have been supplied for this session yet.  If you click on red link it will automatically create a new page for you to add your notes. If you called a session and it didn't happen or was merged, please amend this list.
+<a data-flickr-embed="true"  href="https://www.flickr.com/photos/lloyd-davis/42094643614/in/dateposted/" title="IMG_20180613_121703"><img src="https://farm2.staticflickr.com/1759/42094643614_39f725e3d7.jpg" width="500" height="424" alt="IMG_20180613_121703"></a>
+
+This free [unconference](https://en.wikipedia.org/wiki/Unconference) organised by [CKOP](http://business-school.open.ac.uk/research/activity/CKOP) took place on 13th June in London and was open to anyone interested in the future of professional work.  Our invitation asked:
+
+* How will we, as professionals, organise our work and learning in the future?
+
+* What is the role of expert knowledge in professional work?
+
+* How are technological and social innovations transforming professional work?
+
+* How is professional work being shaped by uncertainty, precarity and change?
+
+## Agenda
+
+At an unconference the agenda is created collaboratively by the group.  The notes here are created in the same spirit, no single person has created this record.  If you attended, we warmly welcome your contributions, writing or editing the notes. You will need to sign up for a github.com account to be able to contribute.  
+
+The links below represent sessions that were called at the beginning of the day.  If the link is red that means that nobody has yet added any notes for that session.  If you click on a red link you will create a new page and you can add your notes.  Please say in your notes whether you're adding something as the person who called the session, someone who attended or someone who didn't attend but has something to say about the subject or further questions to ask.
+
+In the fluid nature of the day, it's possible that the session didn't happen or that it was merged with another. Please do not delete any session titles. These came out as the important things that we wanted to talk about.  They don't stop being important just because we didn't have time to cover them on the day. If you called a session but it didn't happen, you might like to write a short paragraph about what you were thinking and why you thought it was important - the conversation might happen here even if it didn't happen in the room.
 
 ### Session 1
 
-[[Professions 2 Ethics and/or Governance - Nanette Young]]
+[[Professions 2 Ethics and/or Governance]] - Nanette Young
 
-[[How to Asess Competencies coming from Self-Learning - Laura Degiovanni]]
+[[How to Asess Competencies coming from Self-Learning]] - Laura Degiovanni
 
-[[What does the concept of professional/professionalism mean today? - Hilary Somerlad]]
+[[What does the concept of professional/professionalism mean today?]] - Hilary Somerlad
 
-[[The nature of learning in the 4th Age - Jacqueline]]
+[[The nature of learning in the 4th Age]] - Jacqueline
 
-[[Is there still value in the status of professions/professionals? - Cara Reed]]
+[[Is there still value in the status of professions/professionals?]] - Cara Reed
 
-[[Who/What is a Profession(al)? Who Decides what constitutes knowledge? - Caroline]]
+[[Who/What is a Profession(al)? Who Decides what constitutes knowledge?]] - Caroline
 
-[[Working with uncertainty (not just risk) Mark]]
+[[Working with uncertainty (uncertainty doesn't equal risk)]] - Mark
 
-[[How do we support learners and teachers? Humanistic Learning & Assessment - Denise]]
+[[How do we support learners and teachers? Humanistic Learning & Assessment ]] - Denise
 
-[[Training Design - Richard]]
+[[Training Design]] - Richard Gadd
 
 
 ### Session 2
 
-[[How might knowledge in the future differ from knowledge in the present? Ann C]]
+[[How might knowledge in the future differ from knowledge in the present?]] Ann C
 
-[[How will the way we learn be changed by new technologies?]]
+[[How will the way we learn be changed by new technologies?]] - Norman
 
-[[What will be the impact on trainees when traditional "low level" tasks are automated? Edward Hill]]
+[[What will be the impact on trainees when traditional "low level" tasks are automated?]] -  Edward Hill
 
-[[What is the present of knowledge and professions?  What is knowledge? Carlos]]
+[[What is the present of knowledge and professions?  What is knowledge?]] -  Carlos
 
-[[Commercialized or Scientized Expertise - Steffan]]
+[[Commercialized or Scientized Expertise]] - Steffan
 
-[[Where/How do ethics fit into the future of porfessions? Nik Winchester]]
+[[Where/How do ethics fit into the future of porfessions?]] - Nik Winchester
 
-[[Brexit - how is it shaping professional work, knowledge and training - Laura Reeves, Alex Bristow]]
+[[Brexit - how is it shaping professional work, knowledge and training]] - Laura Reeves, Alex Bristow
 
-[[Systems Approach to Training - Richard Gadd]]
+[[Systems Approach to Training]] - Richard Gadd
 
-[[Evaluation - Richard Gadd]]
+[[Evaluation]] - Richard Gadd
 
 
 ### Session 3
 
-[[Company/Self Learning - Vishal Patel]]
+[[Company/Self Learning]]  - Vishal Patel
 
-[[How low level managers develop practices in orgs. Learning in changing context. - Olga]]
+[[How low level managers develop practices in orgs. Learning in changing context.]] - Olga
 
-[[What is the future for manager education? - Ali]]
+[[What is the future for manager education?]]  - Ali
 
-[[How can we build on what we do today? - Emma]]
+[[How can we build on what we do today?]] - Emma
 
-[[Non-professionals in the professions - generating trust - Edward]]
+[[Non-professionals in the professions - generating trust]] - Edward
 
-[[Definitions of knowledge, professions and competencies - emotional labour, "innate" skills - Rachael]]
+[[Definitions of knowledge, professions and competencies - emotional labour, "innate" skills]] - Rachael
 
-[[Training - what might a future training establishment look like? - Richard Gadd]]
+[[Training - what might a future training establishment look like?]] - Richard Gadd
 
 
 
