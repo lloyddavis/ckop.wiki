@@ -24,7 +24,7 @@ In the fluid nature of the day, it's possible that the session didn't happen or 
 
 ### Session 1
 
-[[Professions 2 Ethics and/or Governance]] - Nanette Young
+[[Professions, Ethics and Governance]] - Nanette Young
 
 [[How to Asess Competencies coming from Self-Learning]] - Laura Degiovanni
 
