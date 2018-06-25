@@ -28,7 +28,7 @@ In the fluid nature of the day, it's possible that the session didn't happen or 
 
 [[How to Assess Competencies coming from Self-Learning | How to Assess Competencies coming from Self-Learning]] - Laura Degiovanni
 
-[[What does the concept of professional/professionalism mean today? | What does the concept of professional/professionalism mean today?]] - Hilary Sommerlad
+[[What does the concept of professional professionalism mean today | What does the concept of professional/professionalism mean today?]] - Hilary Sommerlad
 
 [[The nature of learning in the 4th Age | The nature of learning in the 4th Age]] - Jacqueline Venencia
 
