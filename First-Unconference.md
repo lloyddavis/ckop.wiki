@@ -32,32 +32,32 @@ In the fluid nature of the day, it's possible that the session didn't happen or 
 
 [[The nature of learning in the 4th Age | The nature of learning in the 4th Age]] - Jacqueline Venencia
 
-[[Is there still value in the status of professions/professionals? | Is there still value in the status of professions/professionals?]] - Cara Reed
+[[Is there still value in the status of professions-professionals | Is there still value in the status of professions/professionals?]] - Cara Reed
 
 [[Who/What is a Profession(al)? Who Decides what constitutes knowledge? | Who/What is a Profession(al)? Who Decides what constitutes knowledge?]] - Caroline Clarke
 
-[[Working with uncertainty (uncertainty doesn't equal risk) | Working with uncertainty (uncertainty doesn't equal risk)]] - Mark Fenton-O'Creevy
+[[Working with uncertainty uncertainty does not equal risk | Working with uncertainty (uncertainty doesn't equal risk)]] - Mark Fenton-O'Creevy
 
-[[How do we support learners and teachers? Humanistic Learning & Assessment | How do we support learners and teachers? Humanistic Learning & Assessment ]] - Denise Preece
+[[How do we support learners and teachers Humanistic Learning and Assessment | How do we support learners and teachers? Humanistic Learning & Assessment ]] - Denise Preece
 
 [[Training Design | Training Design]] - Richard Gadd
 
 
 ### Session 2
 
-[[How might knowledge in the future differ from knowledge in the present? | How might knowledge in the future differ from knowledge in the present?]] Ann Cuncliffe
+[[How might knowledge in the future differ from knowledge in the present | How might knowledge in the future differ from knowledge in the present?]] Ann Cuncliffe
 
-[[How will the way we learn be changed by new technologies? | How will the way we learn be changed by new technologies?]] - Norman Edwards
+[[How will the way we learn be changed by new technologies | How will the way we learn be changed by new technologies?]] - Norman Edwards
 
-[[What will be the impact on trainees when traditional "low level" tasks are automated? | What will be the impact on trainees when traditional "low level" tasks are automated?]] - Edward Hill
+[[What will be the impact on trainees when traditional low level tasks are automated | What will be the impact on trainees when traditional "low level" tasks are automated?]] - Edward Hill
 
-[[What is the present of knowledge and professions?  What is knowledge? | What is the present of knowledge and professions?  What is knowledge?]] - Carlos Azevedo
+[[What is the present of knowledge and professions What is knowledge | What is the present of knowledge and professions?  What is knowledge?]] - Carlos Azevedo
 
 [[Commercialized or Scientized Expertise | Commercialized or Scientized Expertise]] - Staffan Furusten
 
-[[Where/How do ethics fit into the future of porfessions? | Where/How do ethics fit into the future of porfessions?]] - Nik Winchester
+[[Where-How do ethics fit into the future of porfessions | Where/How do ethics fit into the future of porfessions?]] - Nik Winchester
 
-[[Brexit - how is it shaping professional work, knowledge and training | Brexit - how is it shaping professional work, knowledge and training]] - Laura Reeves, Alex Bristow
+[[Brexit how is it shaping professional work knowledge and training | Brexit - how is it shaping professional work, knowledge and training]] - Laura Reeves, Alex Bristow
 
 [[Systems Approach to Training | Systems Approach to Training]] - Richard Gadd
 
@@ -66,19 +66,19 @@ In the fluid nature of the day, it's possible that the session didn't happen or 
 
 ### Session 3
 
-[[Company/Self Learning | Company/Self Learning]]  - Vishal Patel
+[[Company-Self Learning | Company/Self Learning]]  - Vishal Patel
 
-[[How low level managers develop practices in orgs. Learning in changing context. | How low level managers develop practices in orgs. Learning in changing context.]] - Olga Andrianova
+[[How low level managers develop practices in orgs Learning in changing context | How low level managers develop practices in orgs. Learning in changing context.]] - Olga Andrianova
 
-[[What is the future for manager education? | What is the future for manager education?]] - Ali Rostron
+[[What is the future for manager education | What is the future for manager education?]] - Ali Rostron
 
-[[How can we build on what we do today? | How can we build on what we do today?]] - Emma Bell
+[[How can we build on what we do today | How can we build on what we do today?]] - Emma Bell
 
-[[Non-professionals in the professions - generating trust | Non-professionals in the professions - generating trust]] - Edward Hill
+[[Non-professionals in the professions-generating trust | Non-professionals in the professions - generating trust]] - Edward Hill
 
-[[Definitions of knowledge, professions and competencies - emotional labour, "innate" skills | Definitions of knowledge, professions and competencies - emotional labour, "innate" skills]] - Rachael McIlroy
+[[Definitions of knowledge, professions and competencies-emotional labour innate skills | Definitions of knowledge, professions and competencies - emotional labour, "innate" skills]] - Rachael McIlroy
 
-[[Training - what might a future training establishment look like? | Training - what might a future training establishment look like?]] - Richard Gadd
+[[Training-what might a future training establishment look like | Training - what might a future training establishment look like?]] - Richard Gadd
 
 
 
