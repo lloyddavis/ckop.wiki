@@ -36,7 +36,7 @@ Vishal Patel
 
 Denise Preece
 
-Cara Reed
+Cara Reed: I am a lecturer in organisation studies in Swansea University' School of Management. My interest is in the attempts by corporate occupations (such as management consulting, HR, IT, but in particular public relations) to professionalise which I explore through the lens of identities and discourse. For more about me visit http://www.swansea.ac.uk/staff/som/academic-staff/c.reed/
 
 Laura Reeves
 
