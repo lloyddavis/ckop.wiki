@@ -13,3 +13,10 @@ This led to a wider reflection on the difficulty to mobilise when profession bec
 The group considered how these debates and issues were reflected in academia, where Emma observed that it can be seen in the increasing pressure to meet metrics and standardisation (which had featured in recent news headlines in academic press) and the impact on the early career researcher that are likely to leave the profession under these pressures.  
 
 It led the group to surmise that there was a lessening trust in professions to organise societies but with it had been an increasing trust in organisations rather than professions to play this role. This was resulting in the emergence of the notion of public trust and social good in relation to corporate professions, which Cara observed in public relations. 
+
+Other notes:
+Separation of expert and public knowledge is becoming increasingly eroded
+We discussed the fluid/eroding status of professions, e.g. nursing – defined as women’s work and associated with emotional labour, problem of nurses leaving the profession, also impacting on mental wellbeing 
+Discourse of ‘quality’ and client service is being used for cost-cutting purposes, this is happening in contexts such as Sweden as well as the UK
+At the same time, occupations such as Public Relations are seeking to become recognised as professionals which is puzzling
+
