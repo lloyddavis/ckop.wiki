@@ -1,3 +1,5 @@
+#### A couple of people have reported having problems editing pages or having their account flagged especially when they've just made a new account.  If you've just got your github account and you try to edit a page but it won't save, please e-mail support@github.com to explain what's happening.
+
 If this is your first time working with a wiki, or even if you just don't use them every day you might need a little help.
 
 A wiki is a collection of webpages that anyone can create, edit or change.
