@@ -1,8 +1,10 @@
+## ‘The Ethical Responsibilities of Professionals in a Climate of Uncertainty’
+
 ## Session 1
 
 [[How/Does ideology shape responsible/sustainability learning practices?]] - Olga
 
-[[What do we mean by ethics & what do we mean by professionalism?]] - Hilary
+[[What do we mean by ethics & what do we mean by professionalism? | https://etherpad.net/p/ckop19-s1lion ]] - Hilary
 
 [[If I walked into a room, how would I see Leadership in practice/action?]] - Simon M
 
