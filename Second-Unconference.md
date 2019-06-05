@@ -1,6 +1,6 @@
 ## ‘The Ethical Responsibilities of Professionals in a Climate of Uncertainty’
 
-<a data-flickr-embed="true"  href="https://www.flickr.com/photos/lloyd-davis/48008418916/in/photostream/" title="CKOP 2nd Unconference"><img src="https://live.staticflickr.com/65535/48008418916_a9cccaf0f2_z.jpg" width="640" height="427" alt="CKOP 2nd Unconference"></a><script async src="//embedr.flickr.com/assets/client-code.js" charset="utf-8"></script>
+<a data-flickr-embed="true"  href="https://www.flickr.com/photos/lloyd-davis/48008418916/in/photostream/" title="CKOP 2nd Unconference"><img src="https://live.staticflickr.com/65535/48008418916_a9cccaf0f2_z.jpg" width="640" height="427" alt="CKOP 2nd Unconference"></a>
 
 ## Session 1
 
