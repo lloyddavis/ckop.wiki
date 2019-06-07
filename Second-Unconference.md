@@ -13,7 +13,7 @@ We expected conversations to arise around:
 * How can professionals counter discourses which cast doubt on their professional expertise and integrity?
 * What possible responses are open to professionals to ensure that their ethics and values are not eroded?
 
-## Agenda Setting
+## Agenda Setting & Reports
 
 At our unconferences the agenda for the day is set by participants expressing questions or subject areas that they feel are important to work on.  Participants who suggest a topic for conversation are expected to report something of what happened during their session.  The links below will take you to an editor (with version control!) for you to see what has been reported or to add your own experience and thoughts on the subject if you were there.
 
