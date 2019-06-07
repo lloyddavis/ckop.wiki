@@ -2,6 +2,8 @@
 
 <a data-flickr-embed="true"  href="https://www.flickr.com/photos/lloyd-davis/48008418916/in/photostream/" title="CKOP 2nd Unconference"><img src="https://live.staticflickr.com/65535/48008418916_a9cccaf0f2_z.jpg" width="640" height="427" alt="CKOP 2nd Unconference"></a>
 
+Our second unconference took place in London on June 5th 2019.
+
 Challenges to the ethics of professionals arise from multiple sources, ranging from distrust of their values and expertise, to pressures emanating from managerialism and sparse resources. Our invitation was open to practitioners and researchers in health, law, education, business, politics, journalism and technology.
 
 We expected conversations to arise around:
