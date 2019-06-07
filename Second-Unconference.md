@@ -2,6 +2,19 @@
 
 <a data-flickr-embed="true"  href="https://www.flickr.com/photos/lloyd-davis/48008418916/in/photostream/" title="CKOP 2nd Unconference"><img src="https://live.staticflickr.com/65535/48008418916_a9cccaf0f2_z.jpg" width="640" height="427" alt="CKOP 2nd Unconference"></a>
 
+Challenges to the ethics of professionals arise from multiple sources, ranging from distrust of their values and expertise, to pressures emanating from managerialism and sparse resources. Our invitation was open to practitioners and researchers in health, law, education, business, politics, journalism and technology.
+
+We expected conversations to arise around:
+* What are the key responsibilities of public sector professionals today?
+* What specific ethical challenges arise from the managerial reforms that have re-shaped the public sector in the interests of the market?
+* How do professionals contend with requirements to privilege commercial interests versus the values of service?
+* How can professionals counter discourses which cast doubt on their professional expertise and integrity?
+* What possible responses are open to professionals to ensure that their ethics and values are not eroded?
+
+## Agenda Setting
+
+At our unconferences the agenda for the day is set by participants expressing questions or subject areas that they feel are important to work on.  Participants who suggest a topic for conversation are expected to report something of what happened during their session.  The links below will take you to an editor (with version control!) for you to see what has been reported or to add your own experience and thoughts on the subject if you were there.
+
 ## Session 1
 
 [[How/Does ideology shape responsible/sustainability learning practices? | https://etherpad.net/p/ckop19-s1tortoise ]] - Olga
